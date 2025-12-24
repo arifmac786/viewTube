@@ -9,7 +9,7 @@ dotenv.config({
 export const mongoUri = process.env.MONGO_URI
 const port = process.env.PORT
 
-connectDb()\
+connectDb()
 .then(()=>{
    app.listen(port,()=>{
     console.log('App listening on PORT',port);
