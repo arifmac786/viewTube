@@ -1,6 +1,8 @@
 import mongoose from "mongoose"
-import { mongoUri } from "../index.js"
+import { mongoUri } from "../config.js";
 
+
+ 
 const connectDb = async function (){
     try {
         const connectionInstanse = await mongoose.connect(mongoUri)
